@@ -1,5 +1,6 @@
 return {
   "yetone/avante.nvim",
+  enabled = false,
   version = false, -- Never set this value to "*"! Never!
   -- enabled = false,
   opts = {
